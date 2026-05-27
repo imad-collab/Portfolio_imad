@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mohammed Imaduddin | IT Support Specialist</title>
-    <meta name="description" content="Portfolio of Mohammed Imaduddin - IT Specialist specializing in Technical Support, Systems Administration, and Cloud Technologies">
+    <title>Mohammed Imaduddin | IT Support & Cybersecurity Specialist</title>
+    <meta name="description" content="Portfolio of Mohammed Imaduddin - IT & Cybersecurity Specialist specializing in SOC Analysis, Threat Detection, Incident Response, Technical Support, and Cloud Technologies">
     <meta name="author" content="Mohammed Imaduddin">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👨‍💻</text></svg>">
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -483,10 +483,14 @@
         /* Skills Section */
         .skills-grid {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
+            grid-template-columns: repeat(4, 1fr);
             gap: 24px;
-            position: relative;
-            z-index: 1;
+        }
+
+        @media (max-width: 1100px) {
+            .skills-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
         }
 
         .skill-card {
@@ -1672,12 +1676,13 @@
                 <i class="fas fa-bars"></i>
             </button>
             <div class="nav-links" id="navLinks">
+                <a href="#about">About</a>
                 <a href="#skills">Skills</a>
                 <a href="#experience">Experience</a>
                 <a href="#education">Education</a>
                 <a href="#activities">Activities</a>
                 <a href="#contact">Contact</a>
-                <a href="Resume.pdf" class="nav-cta" download>Download CV</a>
+                <a href="SOC_Resume.pdf" class="nav-cta" download>Download CV</a>
             </div>
         </div>
     </nav>
@@ -1777,38 +1782,38 @@
                 <div class="hero-text">
                     <div class="hero-badge">
                         <span class="dot"></span>
-                        Available for opportunities
+                        Open to SOC &amp; IT Security Roles
                     </div>
                     <h1>
                         <span class="hero-greeting">Hi, I'm</span> <span class="hero-name">Mohammed</span><br>
-                        <span class="gradient-text">IT Support Specialist</span>
+                        <span class="gradient-text">IT Support &amp; Cybersecurity Specialist</span>
                     </h1>
                     <p class="hero-description">
-                        Proactive IT professional with hands-on experience in technical support,
-                        systems administration, and cloud technologies. Currently pursuing M.S. in
-                        Information Technology at Victoria Institute of Technology.
+                        Cybersecurity professional with experience in SOC operations, incident handling, endpoint
+                        management, and Microsoft security technologies. Skilled in SIEM monitoring, incident response,
+                        Microsoft Sentinel, Splunk, Defender XDR, MITRE ATT&amp;CK, and cloud security across Azure &amp; AWS.
                     </p>
                     <div class="hero-buttons">
                         <a href="#contact" class="btn btn-primary">
                             <i class="fas fa-paper-plane"></i>
                             Get in Touch
                         </a>
-                        <a href="Resume.pdf" class="btn btn-secondary" download>
+                        <a href="SOC_Resume.pdf" class="btn btn-secondary" download>
                             <i class="fas fa-download"></i>
                             Download Resume
                         </a>
                     </div>
                     <div class="hero-stats">
                         <div class="stat-item">
-                            <div class="stat-value">500+</div>
-                            <div class="stat-label">Tickets Resolved</div>
+                            <div class="stat-value">2+</div>
+                            <div class="stat-label">Years in SOC &amp; IT Ops</div>
                         </div>
                         <div class="stat-item">
-                            <div class="stat-value">94%</div>
-                            <div class="stat-label">System Reliability</div>
+                            <div class="stat-value">L1</div>
+                            <div class="stat-label">SOC Analyst</div>
                         </div>
                         <div class="stat-item">
-                            <div class="stat-value">5+</div>
+                            <div class="stat-value">8+</div>
                             <div class="stat-label">Certifications</div>
                         </div>
                     </div>
@@ -1816,6 +1821,50 @@
                 <div class="hero-image">
                     <div class="hero-image-wrapper">
                         <img src="profile.jpg" alt="Mohammed Imaduddin">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" style="padding: 80px 0; background: var(--dark-secondary); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+        <div class="container">
+            <div class="section-header fade-up">
+                <h2 class="section-label">
+                    <i class="fas fa-user"></i>
+                    <span>About Me</span>
+                </h2>
+            </div>
+            <div class="fade-up" style="max-width: 860px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start;">
+                <div>
+                    <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.85; margin-bottom: 20px;">
+                        I am a cybersecurity professional with experience supporting enterprise environments across
+                        <strong style="color: var(--text-primary);">security operations, incident handling, endpoint management,</strong>
+                        and Microsoft technologies.
+                    </p>
+                    <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.85;">
+                        I have a strong interest in <strong style="color: var(--text-primary);">SOC operations, incident monitoring, security analysis,
+                        and endpoint security</strong>, supported by analytical problem-solving, attention to detail,
+                        and strong communication skills.
+                    </p>
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 14px;">
+                    <div style="background: var(--dark-tertiary); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 16px 20px; display: flex; align-items: center; gap: 14px;">
+                        <i class="fas fa-map-marker-alt" style="color: var(--primary); font-size: 1.1rem; width: 20px;"></i>
+                        <span style="color: var(--text-secondary);">Melbourne, Victoria, Australia</span>
+                    </div>
+                    <div style="background: var(--dark-tertiary); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 16px 20px; display: flex; align-items: center; gap: 14px;">
+                        <i class="fas fa-graduation-cap" style="color: var(--primary); font-size: 1.1rem; width: 20px;"></i>
+                        <span style="color: var(--text-secondary);">M.S. Information Technology &mdash; VIT, GPA 3.82</span>
+                    </div>
+                    <div style="background: var(--dark-tertiary); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 16px 20px; display: flex; align-items: center; gap: 14px;">
+                        <i class="fas fa-briefcase" style="color: var(--primary); font-size: 1.1rem; width: 20px;"></i>
+                        <span style="color: var(--text-secondary);">2+ Years in SOC &amp; IT Operations</span>
+                    </div>
+                    <div style="background: var(--dark-tertiary); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 16px 20px; display: flex; align-items: center; gap: 14px;">
+                        <i class="fas fa-envelope" style="color: var(--primary); font-size: 1.1rem; width: 20px;"></i>
+                        <a href="mailto:imad0414@gmail.com" style="color: var(--text-secondary); text-decoration: none;">imad0414@gmail.com</a>
                     </div>
                 </div>
             </div>
@@ -1849,7 +1898,7 @@
                     <span>Technical Expertise</span>
                 </h2>
                 <p class="section-description">
-                    Comprehensive technical skills spanning IT support, cloud platforms, and development tools
+                    Comprehensive technical skills spanning cybersecurity, SOC operations, IT support, cloud platforms, and development tools
                 </p>
             </div>
             <div class="skills-grid">
@@ -1923,6 +1972,33 @@
                         <span class="skill-tag">Automation</span>
                     </div>
                 </div>
+                <div class="skill-card fade-up">
+                    <div class="skill-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="skill-title">Cybersecurity &amp; SOC</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">SIEM (Splunk)</span>
+                        <span class="skill-tag">Threat Detection</span>
+                        <span class="skill-tag">Incident Response</span>
+                        <span class="skill-tag">Log Analysis</span>
+                        <span class="skill-tag">MITRE ATT&amp;CK</span>
+                        <span class="skill-tag">Wireshark</span>
+                    </div>
+                </div>
+                <div class="skill-card fade-up">
+                    <div class="skill-icon">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <h3 class="skill-title">Network Security</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Firewall Config</span>
+                        <span class="skill-tag">VPN</span>
+                        <span class="skill-tag">IDS/IPS</span>
+                        <span class="skill-tag">Vulnerability Scanning</span>
+                        <span class="skill-tag">TCP/IP</span>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -1952,36 +2028,76 @@
                     <span>Career Journey</span>
                 </h2>
                 <p class="section-description">
-                    Specialist experience in technical support and IT operations
+                    Specialist experience in technical support, IT operations, and cybersecurity practices
                 </p>
             </div>
             <div class="experience-container">
-                <div class="experience-card fade-up">
+                <!-- DHL Global Forwarding -->
+                <div class="experience-card fade-up" style="margin-bottom: 24px;">
                     <div class="experience-header">
                         <div class="experience-company">
-                            <div class="company-logo">E</div>
+                            <div class="company-logo" style="background: linear-gradient(135deg, #FFCC00, #D40511); color: #fff; font-size: 1rem;">DHL</div>
                             <div>
-                                <h3 class="experience-title">Technical Support Intern</h3>
-                                <p class="experience-subtitle">ExcelR Solutions • Hyderabad, India</p>
+                                <h3 class="experience-title">IT Operations &amp; Support Coordinator</h3>
+                                <p class="experience-subtitle">DHL Global Forwarding • Melbourne, Victoria</p>
                             </div>
                         </div>
-                        <span class="experience-date">Nov 2022 – Aug 2023</span>
+                        <span class="experience-date">May 2025 – Feb 2026</span>
+                    </div>
+                    <div class="skill-tags" style="margin-bottom: 20px; gap: 6px; display: flex; flex-wrap: wrap;">
+                        <span class="skill-tag">Active Directory</span><span class="skill-tag">Azure AD</span><span class="skill-tag">Microsoft Intune</span><span class="skill-tag">SCCM</span><span class="skill-tag">PowerShell</span><span class="skill-tag">ServiceNow</span><span class="skill-tag">Jira</span><span class="skill-tag">Microsoft 365</span><span class="skill-tag">VPN</span><span class="skill-tag">DNS/DHCP</span>
                     </div>
                     <ul class="experience-list">
                         <li>
-                            <strong>Ticket Management:</strong> Managed and resolved 500+ monthly JIRA support tickets with automated workflow recommendations, reducing manual ticket triage time by 30% and improving first-response time from 2 hours to 1.4 hours
+                            <strong>End-User Support:</strong> Supported end users across Microsoft 365, Windows 10/11, and enterprise endpoint environments including Outlook, Teams, SharePoint, and OneDrive.
                         </li>
                         <li>
-                            <strong>Technical Troubleshooting:</strong> Provided technical troubleshooting support for system issues, analyzing 50,000+ data points to identify root causes and implement solutions that improved system accuracy by 5%
+                            <strong>ITSM &amp; ITIL:</strong> Managed incident and request workflows using ServiceNow and Jira following ITIL-based operational procedures — maintaining accurate ticket documentation, escalation tracking, and reporting.
                         </li>
                         <li>
-                            <strong>System Reliability:</strong> Collaborated with 5-member technical team to monitor and maintain transaction processing systems handling 100,000+ daily transactions, ensuring 94% system reliability
+                            <strong>Networking:</strong> Troubleshot connectivity issues involving DNS, DHCP, VPN, and TCP/IP across enterprise environments.
                         </li>
                         <li>
-                            <strong>SQL Optimization:</strong> Designed and optimized data processing workflows using SQL, reducing database query execution time by 87% (from 6 hours to 45 minutes)
+                            <strong>Endpoint Management:</strong> Supported device administration and provisioning using Microsoft Intune and SCCM concepts across Windows 10/11 and macOS.
                         </li>
                         <li>
-                            <strong>Documentation:</strong> Documented technical procedures and created knowledge base articles for common system issues, improving team efficiency
+                            <strong>Identity &amp; Access:</strong> Assisted users with authentication, access, and Microsoft ecosystem issues including Azure AD and Active Directory.
+                        </li>
+                        <li>
+                            <strong>Collaboration:</strong> Worked with internal IT teams to resolve technical incidents, improve operational efficiency, and develop troubleshooting and communication skills in enterprise environments.
+                        </li>
+                    </ul>
+                </div>
+                <!-- ExcelR Solutions SOC Analyst L1 -->
+                <div class="experience-card fade-up">
+                    <div class="experience-header">
+                        <div class="experience-company">
+                            <div class="company-logo" style="background: linear-gradient(135deg, #EF4444, #DC2626);">🛡️</div>
+                            <div>
+                                <h3 class="experience-title">SOC Analyst L1</h3>
+                                <p class="experience-subtitle">ExcelR Solutions • Hyderabad, India</p>
+                            </div>
+                        </div>
+                        <span class="experience-date">Feb 2022 – Dec 2023</span>
+                    </div>
+                    <div class="skill-tags" style="margin-bottom: 20px; gap: 6px; display: flex; flex-wrap: wrap;">
+                        <span class="skill-tag">Microsoft Sentinel</span><span class="skill-tag">M365 Defender</span><span class="skill-tag">Defender for Identity</span><span class="skill-tag">Defender for Cloud Apps</span><span class="skill-tag">MEM</span><span class="skill-tag">KQL</span><span class="skill-tag">Azure AD</span><span class="skill-tag">ServiceNow</span><span class="skill-tag">MITRE ATT&amp;CK</span>
+                    </div>
+                    <ul class="experience-list">
+                        <li>
+                            <strong>SIEM Monitoring:</strong> Monitored and triaged security alerts through Microsoft Sentinel SIEM, analysing network traffic and log data using KQL to identify genuine intrusion attempts and separate them from false positives under a 24/7 SLA.
+                        </li>
+                        <li>
+                            <strong>Phishing Investigation:</strong> Investigated phishing, spam, and malicious email reports — pulling apart email headers, checking URLs against threat intelligence, and reviewing attachments to determine whether users had been compromised and what immediate action was needed.
+                        </li>
+                        <li>
+                            <strong>IOC Hunting:</strong> Hunted IOCs across Microsoft 365 Defender, Defender for Identity, and Defender for Cloud Apps — correlating indicators across endpoints, user identities, and cloud applications to build a full picture before escalating to senior analysts.
+                        </li>
+                        <li>
+                            <strong>Incident Response:</strong> Participated in incident response workflows including alert triage, escalation, and containment support following established SOC playbooks.
+                        </li>
+                        <li>
+                            <strong>Investigation Support:</strong> Supported investigation activities by reviewing logs, alerts, and incident timelines to assist senior analysts with root cause analysis and documentation.
                         </li>
                     </ul>
                 </div>
@@ -2022,9 +2138,8 @@
                     <h3 class="education-degree">M.S. in Information Technology</h3>
                     <p class="education-school">Victoria Institute of Technology</p>
                     <p class="education-details">
-                        <strong>Concentrations:</strong> Intelligence and Modeling/Simulations<br>
-                        <strong>Coursework:</strong> Data Structures, Machine Learning, AI, OOP<br>
-                        Expected Graduation: May 2026
+                        <strong>Coursework:</strong> Data Structures &amp; Algorithms, Machine Learning, AI, OOP<br>
+                        Graduated: May 2026
                     </p>
                     <span class="education-badge">
                         <i class="fas fa-star"></i>
@@ -2051,25 +2166,37 @@
                 </h2>
             </div>
             <div class="cert-grid fade-up">
+                <div class="cert-badge" style="border-color: rgba(239,68,68,0.5); background: rgba(239,68,68,0.1);">
+                    <i class="fas fa-shield-alt" style="color: #EF4444;"></i>
+                    SC-200 Security Operations Analyst <span style="font-size:0.75rem; color: var(--text-muted); margin-left:4px;">(Planned)</span>
+                </div>
                 <div class="cert-badge">
                     <i class="fab fa-microsoft"></i>
-                    Azure AI Fundamentals (2025)
+                    AZ-900 Azure Fundamentals
+                </div>
+                <div class="cert-badge">
+                    <i class="fab fa-microsoft"></i>
+                    AI-900 Azure AI Fundamentals
                 </div>
                 <div class="cert-badge">
                     <i class="fas fa-chart-bar"></i>
-                    Tableau Desktop Specialist (2025)
-                </div>
-                <div class="cert-badge">
-                    <i class="fab fa-microsoft"></i>
-                    Power BI Data Visualization (2025)
-                </div>
-                <div class="cert-badge">
-                    <i class="fas fa-cloud"></i>
-                    Oracle Cloud Infrastructure (2025)
+                    Tableau Desktop Specialist
                 </div>
                 <div class="cert-badge">
                     <i class="fas fa-brain"></i>
-                    Oracle AI Foundations (2025)
+                    Oracle AI Foundations Associate
+                </div>
+                <div class="cert-badge">
+                    <i class="fas fa-cloud"></i>
+                    Oracle Cloud Infrastructure Associate
+                </div>
+                <div class="cert-badge">
+                    <i class="fab fa-microsoft"></i>
+                    Microsoft Power BI – Analyzing &amp; Visualizing Data
+                </div>
+                <div class="cert-badge">
+                    <i class="fab fa-aws"></i>
+                    AWS Cloud Practitioner Fundamentals
                 </div>
             </div>
         </div>
@@ -2148,6 +2275,28 @@
                         Participated in 12+ AWS, Oracle Cloud, and Docker community meetups. Engaged in 6 hackathons with 2 top 3 finishes, building NLP and AI-powered applications.
                     </p>
                 </div>
+                <div class="activity-card fade-up">
+                    <div class="activity-header">
+                        <div class="activity-icon" style="color: #EF4444;">
+                            <i class="fas fa-flag"></i>
+                        </div>
+                        <h3 class="activity-title">CTF & SOC Practice</h3>
+                    </div>
+                    <p class="activity-description">
+                        Actively practising SOC skills through Capture The Flag (CTF) challenges and hands-on labs covering SIEM, threat hunting, log analysis, and incident response simulations.
+                    </p>
+                </div>
+                <div class="activity-card fade-up">
+                    <div class="activity-header">
+                        <div class="activity-icon" style="color: #00A4EF;">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3 class="activity-title">Microsoft Security Community</h3>
+                    </div>
+                    <p class="activity-description">
+                        Engaged with the Microsoft Security community, following threat intelligence updates, studying SC-200 Security Operations content, and keeping current with Defender &amp; Sentinel best practices.
+                    </p>
+                </div>
             </div>
         </div>
     </section>
@@ -2158,7 +2307,8 @@
             <div class="contact-content fade-up">
                 <h2 class="contact-title">Let's Connect</h2>
                 <p class="contact-description">
-                    Ready to bring IT support and systems administration expertise to your team.
+                    Ready to bring IT support, cybersecurity, and SOC analyst expertise to your team.
+                    Open to roles in IT Security, SOC Analysis, or Technical Support.
                     Feel free to reach out for opportunities or collaborations.
                 </p>
                 <div class="contact-links">
@@ -2186,7 +2336,7 @@
     <!-- Footer -->
     <footer>
         <div class="container">
-            <p>© 2025 Mohammed Imaduddin. Built with passion in Melbourne, Australia.</p>
+            <p>© 2026 Mohammed Imaduddin. Built with passion in Melbourne, Australia.</p>
         </div>
     </footer>
 
